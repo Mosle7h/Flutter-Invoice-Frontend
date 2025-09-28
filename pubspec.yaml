@@ -1,0 +1,20 @@
+name: invoice_frontend
+description: A Flutter frontend for the invoice backend
+publish_to: 'none' # prevent publishing to pub.dev
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  http: ^1.1.0
+  dio: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
